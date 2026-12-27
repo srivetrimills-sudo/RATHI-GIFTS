@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>  
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNTITLED | Pink Boutique</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#fff8fb;color:#61394d}
+header{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:18px 7%;background:white;position:sticky;top:0;
+ box-shadow:0 3px 15px #eab4cc44;z-index:10
+}
+.logo{font-size:25px;font-weight:800;letter-spacing:3px;color:#c66d96}
+nav a{text-decoration:none;color:#61394d;margin:12px;font-size:13px}
+.bag{background:#ffe5ef;border:0;padding:11px 18px;border-radius:25px;color:#a64f77;cursor:pointer}
+.hero{
+ margin:22px;padding:55px 8%;border-radius:25px;
+ background:linear-gradient(120deg,#ffe6f0,#f4bfd5);
+ display:flex;align-items:center;justify-content:space-between;
+ min-height:340px
+}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.2;color:#984c70}
+.hero p{margin:18px 0;color:#80536a}
+.btn{
+ display:inline-block;background:#a94f78;color:white;
+ border:0;padding:13px 25px;border-radius:30px;
+ cursor:pointer;text-decoration:none;font-weight:600
+}
+.bow{font-size:120px}
+section{padding:35px 7%}
+.heading{text-align:center;margin-bottom:28px}
+.heading h2{font-size:27px;color:#a94f78}
+.heading p{font-size:12px;color:#a88797;margin-top:7px}
+.categories{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.categories button{
+ padding:10px 20px;border:1px solid #edc1d5;
+ border-radius:25px;background:white;color:#a94f78;cursor:pointer
+}
+.categories button.active{background:#a94f78;color:white}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px #e6bbcf44}
+.card img{width:100%;height:220px;object-fit:cover}
+.info{padding:15px}
+.info h3{font-size:14px}
+.price{color:#a94f78;font-weight:700;margin:8px 0}
+.info button{width:100%;padding:10px;border:0;border-radius:20px;background:#f6c5d9;color:#873c61;cursor:pointer}
+.about{text-align:center;background:#ffeaf2;margin:25px;border-radius:25px;padding:45px 20px}
+footer{text-align:center;background:#87415f;color:white;padding:30px;font-size:12px}
+footer h2{margin-bottom:10px}
+@media(max-width:750px){
+ nav{display:none}
+ .hero{padding:35px 22px;min-height:270px}
+ .bow{font-size:75px}
+ .products{grid-template-columns:repeat(2,1fr);gap:12px}
+ .card img{height:160px}
+ section{padding:25px 4%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">🎀 UNTITLED</div>
+ <nav>
+  <a href="#">HOME</a>
+  <a href="#shop">SHOP</a>
+  <a href="#about">ABOUT</a>
+ </nav>
+ <button class="bag" onclick="alert('Shopping bag coming soon!')">
+  🛍️ SHOP
+ </button>
+</header>
+
+<div class="hero">
+ <div>
+  <h1>Pretty Things<br>For Pretty Girls ♡</h1>
+  <p>A little gift, a little magic, a lot of love.</p>
+  <a href="#shop" class="btn">EXPLORE COLLECTION →</a>
+ </div>
+ <div class="bow">🎀</div>
+</div>
+
+<section id="shop">
+ <div class="heading">
+  <h2>Our Lovely Collection ♡</h2>
+  <p>Find something pretty for your lovely one</p>
+ </div>
+
+ <div class="categories">
+  <button class="active">ALL</button>
+  <button>KEYCHAINS</button>
+  <button>JEWELLERY</button>
+  <button>ACCESSORIES</button>
+  <button>BEAUTY</button>
+ </div>
+
+ <div class="products">
+
+  <div class="card">
+   <img src="">
+   <div class="info">
+    <h3>Key chain</h3>
+    <div class="price">₹99</div>
+    <button onclick="alert('Coming soon!')">ADD TO BAG ♡</button>
+   </div>
+  </div>
+
+  <div class="card">
+   <img src="">
+   <div class="info">
+    <h3> Hair Ties</h3>
+    <div class="price">₹199</div>
+    <button onclick="alert('Coming soon!')">ADD TO BAG ♡</button>
+   </div>
+  </div>
+
+  <div class="card">
+   <img src="">
+   <div class="info">
+    <h3>Customize bouquet</h3>
+    <div class="price">₹399</div>
+    <button onclick="alert('Coming soon!')">ADD TO BAG ♡</button>
+   </div>
+  </div>
+
+  <div class="card">
+   <img src="">
+   <div class="info">
+    <h3>Cute Soft Idol Toys</h3>
+    <div class="price">₹149</div>
+    <button onclick="alert('Coming soon!')">ADD TO BAG ♡</button>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<div class="about" id="about">
+ <h2>A Little World of Gifts 🎀</h2>
+ <p>Discover your favourite things and make every day pretty.</p>
+</div>
+
+<footer>
+ <h2>🎀 UNTITLED</h2>
+ <p>Pretty Things Pretty Feelings.</p>
+ <p>© 2026 UNTITLED</p>
+</footer>
+
+</body>
+</html>
